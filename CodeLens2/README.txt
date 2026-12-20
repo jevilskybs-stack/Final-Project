@@ -1,10 +1,14 @@
 CodeLens 2.0  ｜  本機程式碼檢查
 ────────────────────────
-已經有第一版
-關閉舊版命令視窗，把 ZIP 完整解壓到新資料夾。保持 Ollama 開啟，雙擊新版 start.bat，保留命令視窗。
-使用先前的 Qwen2.5-Coder 7B 或 3B 即可。若未自動開啟瀏覽器，請貼上命令視窗顯示的本機網址。每次啟動網址可能不同。
-如用 Anaconda，可於 Anaconda Prompt 進入此資料夾後執行 python review.py。需要 Python 3.9 以上，無需 pip 或 npm。
-僅首次尚未安裝模型時需執行 setup.bat 下載。之後可離線使用。啟動工具只會連線至本機 Ollama 127.0.0.1 的 11434 連接埠。
+
+1. 完整解壓縮。使用 Python 3.9 以上版本，建議 3.10 或更新。無須 pip。
+   https://www.python.org/downloads/windows/
+2. 安裝並開啟 Ollama，使用預設的本機連接埠 11434。
+   https://ollama.com/download/windows
+3. 首次請雙擊 setup.bat，按 7 下載 Qwen2.5-Coder 7B，或按 3 下載較小的 3B。
+   下載完成後即可離線分析。若找不到 ollama 指令，重新開啟終端機再試。
+4. 雙擊 start.bat。若使用 Anaconda，可在 Anaconda Prompt 切換到解壓後的資料夾，輸入 python review.py。
+   保留命令視窗。瀏覽器未自動開啟時，複製視窗中的 http://127.0.0.1 網址。結束時按 Ctrl+C。
 
 快速測試
 1. 按「載入範例」。第一行缺少冒號，右側會列出修正前後內容。
