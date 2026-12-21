@@ -1,7 +1,8 @@
-CodeLens 2.0  ｜  本機程式碼檢查
+A113221022 資管三乙 韓子謙
+CodeLens 2.0  ｜  本機程式碼檢查 第二版
 ────────────────────────
-
-1. 完整解壓縮。使用 Python 3.9 以上版本，建議 3.10 或更新。無須 pip。
+使用前說明(前置條件)
+1. 完整解壓縮。使用 Python 3.9 以上版本，建議 3.10 或更新。
    https://www.python.org/downloads/windows/
 2. 安裝並開啟 Ollama，使用預設的本機連接埠 11434。
    https://ollama.com/download/windows
